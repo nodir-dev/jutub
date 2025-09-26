@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+.markazga {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.taqalgan {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.masofa {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.barmoqcha{
+  cursor: pointer;
+}
